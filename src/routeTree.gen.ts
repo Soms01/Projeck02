@@ -10,33 +10,430 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as Un_managerIndexRouteImport } from './routes/un_manager/index'
+import { Route as TaskIndexRouteImport } from './routes/task/index'
+import { Route as StudentIndexRouteImport } from './routes/student/index'
+import { Route as SpecialitionIndexRouteImport } from './routes/specialition/index'
+import { Route as Pp_ratingIndexRouteImport } from './routes/pp_rating/index'
+import { Route as Pp_managerIndexRouteImport } from './routes/pp_manager/index'
+import { Route as PlaceIndexRouteImport } from './routes/place/index'
+import { Route as FacultationIndexRouteImport } from './routes/facultation/index'
+import { Route as CityIndexRouteImport } from './routes/city/index'
+import { Route as ApplicationIndexRouteImport } from './routes/application/index'
+import { Route as Un_managerNewRouteImport } from './routes/un_manager/new'
+import { Route as Un_managerUn_manageridRouteImport } from './routes/un_manager/$un_managerid'
+import { Route as TaskNewRouteImport } from './routes/task/new'
+import { Route as TaskTaskidRouteImport } from './routes/task/$taskid'
+import { Route as StudentNewRouteImport } from './routes/student/new'
+import { Route as StudentStudentidRouteImport } from './routes/student/$studentid'
+import { Route as SpecialitionNewRouteImport } from './routes/specialition/new'
+import { Route as SpecialitionSpecialitionidRouteImport } from './routes/specialition/$specialitionid'
+import { Route as Pp_ratingNewRouteImport } from './routes/pp_rating/new'
+import { Route as Pp_ratingPp_ratingidRouteImport } from './routes/pp_rating/$pp_ratingid'
+import { Route as Pp_managerNewRouteImport } from './routes/pp_manager/new'
+import { Route as Pp_managerPp_manageridRouteImport } from './routes/pp_manager/$pp_managerid'
+import { Route as PlaceNewRouteImport } from './routes/place/new'
+import { Route as PlacePlaceidRouteImport } from './routes/place/$placeid'
+import { Route as FacultationNewRouteImport } from './routes/facultation/new'
+import { Route as FacultationFacultationidRouteImport } from './routes/facultation/$facultationid'
+import { Route as CityNewRouteImport } from './routes/city/new'
+import { Route as CityCityidRouteImport } from './routes/city/$cityid'
+import { Route as ApplicationNewRouteImport } from './routes/application/new'
+import { Route as ApplicationApplicationidRouteImport } from './routes/application/$applicationid'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Un_managerIndexRoute = Un_managerIndexRouteImport.update({
+  id: '/un_manager/',
+  path: '/un_manager/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaskIndexRoute = TaskIndexRouteImport.update({
+  id: '/task/',
+  path: '/task/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudentIndexRoute = StudentIndexRouteImport.update({
+  id: '/student/',
+  path: '/student/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpecialitionIndexRoute = SpecialitionIndexRouteImport.update({
+  id: '/specialition/',
+  path: '/specialition/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Pp_ratingIndexRoute = Pp_ratingIndexRouteImport.update({
+  id: '/pp_rating/',
+  path: '/pp_rating/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Pp_managerIndexRoute = Pp_managerIndexRouteImport.update({
+  id: '/pp_manager/',
+  path: '/pp_manager/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlaceIndexRoute = PlaceIndexRouteImport.update({
+  id: '/place/',
+  path: '/place/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultationIndexRoute = FacultationIndexRouteImport.update({
+  id: '/facultation/',
+  path: '/facultation/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CityIndexRoute = CityIndexRouteImport.update({
+  id: '/city/',
+  path: '/city/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplicationIndexRoute = ApplicationIndexRouteImport.update({
+  id: '/application/',
+  path: '/application/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Un_managerNewRoute = Un_managerNewRouteImport.update({
+  id: '/un_manager/new',
+  path: '/un_manager/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Un_managerUn_manageridRoute = Un_managerUn_manageridRouteImport.update({
+  id: '/un_manager/$un_managerid',
+  path: '/un_manager/$un_managerid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaskNewRoute = TaskNewRouteImport.update({
+  id: '/task/new',
+  path: '/task/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaskTaskidRoute = TaskTaskidRouteImport.update({
+  id: '/task/$taskid',
+  path: '/task/$taskid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudentNewRoute = StudentNewRouteImport.update({
+  id: '/student/new',
+  path: '/student/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudentStudentidRoute = StudentStudentidRouteImport.update({
+  id: '/student/$studentid',
+  path: '/student/$studentid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpecialitionNewRoute = SpecialitionNewRouteImport.update({
+  id: '/specialition/new',
+  path: '/specialition/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpecialitionSpecialitionidRoute =
+  SpecialitionSpecialitionidRouteImport.update({
+    id: '/specialition/$specialitionid',
+    path: '/specialition/$specialitionid',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const Pp_ratingNewRoute = Pp_ratingNewRouteImport.update({
+  id: '/pp_rating/new',
+  path: '/pp_rating/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Pp_ratingPp_ratingidRoute = Pp_ratingPp_ratingidRouteImport.update({
+  id: '/pp_rating/$pp_ratingid',
+  path: '/pp_rating/$pp_ratingid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Pp_managerNewRoute = Pp_managerNewRouteImport.update({
+  id: '/pp_manager/new',
+  path: '/pp_manager/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Pp_managerPp_manageridRoute = Pp_managerPp_manageridRouteImport.update({
+  id: '/pp_manager/$pp_managerid',
+  path: '/pp_manager/$pp_managerid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlaceNewRoute = PlaceNewRouteImport.update({
+  id: '/place/new',
+  path: '/place/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlacePlaceidRoute = PlacePlaceidRouteImport.update({
+  id: '/place/$placeid',
+  path: '/place/$placeid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultationNewRoute = FacultationNewRouteImport.update({
+  id: '/facultation/new',
+  path: '/facultation/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacultationFacultationidRoute =
+  FacultationFacultationidRouteImport.update({
+    id: '/facultation/$facultationid',
+    path: '/facultation/$facultationid',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CityNewRoute = CityNewRouteImport.update({
+  id: '/city/new',
+  path: '/city/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CityCityidRoute = CityCityidRouteImport.update({
+  id: '/city/$cityid',
+  path: '/city/$cityid',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplicationNewRoute = ApplicationNewRouteImport.update({
+  id: '/application/new',
+  path: '/application/new',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApplicationApplicationidRoute =
+  ApplicationApplicationidRouteImport.update({
+    id: '/application/$applicationid',
+    path: '/application/$applicationid',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/application/$applicationid': typeof ApplicationApplicationidRoute
+  '/application/new': typeof ApplicationNewRoute
+  '/city/$cityid': typeof CityCityidRoute
+  '/city/new': typeof CityNewRoute
+  '/facultation/$facultationid': typeof FacultationFacultationidRoute
+  '/facultation/new': typeof FacultationNewRoute
+  '/place/$placeid': typeof PlacePlaceidRoute
+  '/place/new': typeof PlaceNewRoute
+  '/pp_manager/$pp_managerid': typeof Pp_managerPp_manageridRoute
+  '/pp_manager/new': typeof Pp_managerNewRoute
+  '/pp_rating/$pp_ratingid': typeof Pp_ratingPp_ratingidRoute
+  '/pp_rating/new': typeof Pp_ratingNewRoute
+  '/specialition/$specialitionid': typeof SpecialitionSpecialitionidRoute
+  '/specialition/new': typeof SpecialitionNewRoute
+  '/student/$studentid': typeof StudentStudentidRoute
+  '/student/new': typeof StudentNewRoute
+  '/task/$taskid': typeof TaskTaskidRoute
+  '/task/new': typeof TaskNewRoute
+  '/un_manager/$un_managerid': typeof Un_managerUn_manageridRoute
+  '/un_manager/new': typeof Un_managerNewRoute
+  '/application': typeof ApplicationIndexRoute
+  '/city': typeof CityIndexRoute
+  '/facultation': typeof FacultationIndexRoute
+  '/place': typeof PlaceIndexRoute
+  '/pp_manager': typeof Pp_managerIndexRoute
+  '/pp_rating': typeof Pp_ratingIndexRoute
+  '/specialition': typeof SpecialitionIndexRoute
+  '/student': typeof StudentIndexRoute
+  '/task': typeof TaskIndexRoute
+  '/un_manager': typeof Un_managerIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/application/$applicationid': typeof ApplicationApplicationidRoute
+  '/application/new': typeof ApplicationNewRoute
+  '/city/$cityid': typeof CityCityidRoute
+  '/city/new': typeof CityNewRoute
+  '/facultation/$facultationid': typeof FacultationFacultationidRoute
+  '/facultation/new': typeof FacultationNewRoute
+  '/place/$placeid': typeof PlacePlaceidRoute
+  '/place/new': typeof PlaceNewRoute
+  '/pp_manager/$pp_managerid': typeof Pp_managerPp_manageridRoute
+  '/pp_manager/new': typeof Pp_managerNewRoute
+  '/pp_rating/$pp_ratingid': typeof Pp_ratingPp_ratingidRoute
+  '/pp_rating/new': typeof Pp_ratingNewRoute
+  '/specialition/$specialitionid': typeof SpecialitionSpecialitionidRoute
+  '/specialition/new': typeof SpecialitionNewRoute
+  '/student/$studentid': typeof StudentStudentidRoute
+  '/student/new': typeof StudentNewRoute
+  '/task/$taskid': typeof TaskTaskidRoute
+  '/task/new': typeof TaskNewRoute
+  '/un_manager/$un_managerid': typeof Un_managerUn_manageridRoute
+  '/un_manager/new': typeof Un_managerNewRoute
+  '/application': typeof ApplicationIndexRoute
+  '/city': typeof CityIndexRoute
+  '/facultation': typeof FacultationIndexRoute
+  '/place': typeof PlaceIndexRoute
+  '/pp_manager': typeof Pp_managerIndexRoute
+  '/pp_rating': typeof Pp_ratingIndexRoute
+  '/specialition': typeof SpecialitionIndexRoute
+  '/student': typeof StudentIndexRoute
+  '/task': typeof TaskIndexRoute
+  '/un_manager': typeof Un_managerIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/application/$applicationid': typeof ApplicationApplicationidRoute
+  '/application/new': typeof ApplicationNewRoute
+  '/city/$cityid': typeof CityCityidRoute
+  '/city/new': typeof CityNewRoute
+  '/facultation/$facultationid': typeof FacultationFacultationidRoute
+  '/facultation/new': typeof FacultationNewRoute
+  '/place/$placeid': typeof PlacePlaceidRoute
+  '/place/new': typeof PlaceNewRoute
+  '/pp_manager/$pp_managerid': typeof Pp_managerPp_manageridRoute
+  '/pp_manager/new': typeof Pp_managerNewRoute
+  '/pp_rating/$pp_ratingid': typeof Pp_ratingPp_ratingidRoute
+  '/pp_rating/new': typeof Pp_ratingNewRoute
+  '/specialition/$specialitionid': typeof SpecialitionSpecialitionidRoute
+  '/specialition/new': typeof SpecialitionNewRoute
+  '/student/$studentid': typeof StudentStudentidRoute
+  '/student/new': typeof StudentNewRoute
+  '/task/$taskid': typeof TaskTaskidRoute
+  '/task/new': typeof TaskNewRoute
+  '/un_manager/$un_managerid': typeof Un_managerUn_manageridRoute
+  '/un_manager/new': typeof Un_managerNewRoute
+  '/application/': typeof ApplicationIndexRoute
+  '/city/': typeof CityIndexRoute
+  '/facultation/': typeof FacultationIndexRoute
+  '/place/': typeof PlaceIndexRoute
+  '/pp_manager/': typeof Pp_managerIndexRoute
+  '/pp_rating/': typeof Pp_ratingIndexRoute
+  '/specialition/': typeof SpecialitionIndexRoute
+  '/student/': typeof StudentIndexRoute
+  '/task/': typeof TaskIndexRoute
+  '/un_manager/': typeof Un_managerIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/application/$applicationid'
+    | '/application/new'
+    | '/city/$cityid'
+    | '/city/new'
+    | '/facultation/$facultationid'
+    | '/facultation/new'
+    | '/place/$placeid'
+    | '/place/new'
+    | '/pp_manager/$pp_managerid'
+    | '/pp_manager/new'
+    | '/pp_rating/$pp_ratingid'
+    | '/pp_rating/new'
+    | '/specialition/$specialitionid'
+    | '/specialition/new'
+    | '/student/$studentid'
+    | '/student/new'
+    | '/task/$taskid'
+    | '/task/new'
+    | '/un_manager/$un_managerid'
+    | '/un_manager/new'
+    | '/application'
+    | '/city'
+    | '/facultation'
+    | '/place'
+    | '/pp_manager'
+    | '/pp_rating'
+    | '/specialition'
+    | '/student'
+    | '/task'
+    | '/un_manager'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/application/$applicationid'
+    | '/application/new'
+    | '/city/$cityid'
+    | '/city/new'
+    | '/facultation/$facultationid'
+    | '/facultation/new'
+    | '/place/$placeid'
+    | '/place/new'
+    | '/pp_manager/$pp_managerid'
+    | '/pp_manager/new'
+    | '/pp_rating/$pp_ratingid'
+    | '/pp_rating/new'
+    | '/specialition/$specialitionid'
+    | '/specialition/new'
+    | '/student/$studentid'
+    | '/student/new'
+    | '/task/$taskid'
+    | '/task/new'
+    | '/un_manager/$un_managerid'
+    | '/un_manager/new'
+    | '/application'
+    | '/city'
+    | '/facultation'
+    | '/place'
+    | '/pp_manager'
+    | '/pp_rating'
+    | '/specialition'
+    | '/student'
+    | '/task'
+    | '/un_manager'
+  id:
+    | '__root__'
+    | '/'
+    | '/application/$applicationid'
+    | '/application/new'
+    | '/city/$cityid'
+    | '/city/new'
+    | '/facultation/$facultationid'
+    | '/facultation/new'
+    | '/place/$placeid'
+    | '/place/new'
+    | '/pp_manager/$pp_managerid'
+    | '/pp_manager/new'
+    | '/pp_rating/$pp_ratingid'
+    | '/pp_rating/new'
+    | '/specialition/$specialitionid'
+    | '/specialition/new'
+    | '/student/$studentid'
+    | '/student/new'
+    | '/task/$taskid'
+    | '/task/new'
+    | '/un_manager/$un_managerid'
+    | '/un_manager/new'
+    | '/application/'
+    | '/city/'
+    | '/facultation/'
+    | '/place/'
+    | '/pp_manager/'
+    | '/pp_rating/'
+    | '/specialition/'
+    | '/student/'
+    | '/task/'
+    | '/un_manager/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApplicationApplicationidRoute: typeof ApplicationApplicationidRoute
+  ApplicationNewRoute: typeof ApplicationNewRoute
+  CityCityidRoute: typeof CityCityidRoute
+  CityNewRoute: typeof CityNewRoute
+  FacultationFacultationidRoute: typeof FacultationFacultationidRoute
+  FacultationNewRoute: typeof FacultationNewRoute
+  PlacePlaceidRoute: typeof PlacePlaceidRoute
+  PlaceNewRoute: typeof PlaceNewRoute
+  Pp_managerPp_manageridRoute: typeof Pp_managerPp_manageridRoute
+  Pp_managerNewRoute: typeof Pp_managerNewRoute
+  Pp_ratingPp_ratingidRoute: typeof Pp_ratingPp_ratingidRoute
+  Pp_ratingNewRoute: typeof Pp_ratingNewRoute
+  SpecialitionSpecialitionidRoute: typeof SpecialitionSpecialitionidRoute
+  SpecialitionNewRoute: typeof SpecialitionNewRoute
+  StudentStudentidRoute: typeof StudentStudentidRoute
+  StudentNewRoute: typeof StudentNewRoute
+  TaskTaskidRoute: typeof TaskTaskidRoute
+  TaskNewRoute: typeof TaskNewRoute
+  Un_managerUn_manageridRoute: typeof Un_managerUn_manageridRoute
+  Un_managerNewRoute: typeof Un_managerNewRoute
+  ApplicationIndexRoute: typeof ApplicationIndexRoute
+  CityIndexRoute: typeof CityIndexRoute
+  FacultationIndexRoute: typeof FacultationIndexRoute
+  PlaceIndexRoute: typeof PlaceIndexRoute
+  Pp_managerIndexRoute: typeof Pp_managerIndexRoute
+  Pp_ratingIndexRoute: typeof Pp_ratingIndexRoute
+  SpecialitionIndexRoute: typeof SpecialitionIndexRoute
+  StudentIndexRoute: typeof StudentIndexRoute
+  TaskIndexRoute: typeof TaskIndexRoute
+  Un_managerIndexRoute: typeof Un_managerIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +445,251 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/un_manager/': {
+      id: '/un_manager/'
+      path: '/un_manager'
+      fullPath: '/un_manager'
+      preLoaderRoute: typeof Un_managerIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/task/': {
+      id: '/task/'
+      path: '/task'
+      fullPath: '/task'
+      preLoaderRoute: typeof TaskIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/student/': {
+      id: '/student/'
+      path: '/student'
+      fullPath: '/student'
+      preLoaderRoute: typeof StudentIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/specialition/': {
+      id: '/specialition/'
+      path: '/specialition'
+      fullPath: '/specialition'
+      preLoaderRoute: typeof SpecialitionIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_rating/': {
+      id: '/pp_rating/'
+      path: '/pp_rating'
+      fullPath: '/pp_rating'
+      preLoaderRoute: typeof Pp_ratingIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_manager/': {
+      id: '/pp_manager/'
+      path: '/pp_manager'
+      fullPath: '/pp_manager'
+      preLoaderRoute: typeof Pp_managerIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/place/': {
+      id: '/place/'
+      path: '/place'
+      fullPath: '/place'
+      preLoaderRoute: typeof PlaceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facultation/': {
+      id: '/facultation/'
+      path: '/facultation'
+      fullPath: '/facultation'
+      preLoaderRoute: typeof FacultationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/city/': {
+      id: '/city/'
+      path: '/city'
+      fullPath: '/city'
+      preLoaderRoute: typeof CityIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/': {
+      id: '/application/'
+      path: '/application'
+      fullPath: '/application'
+      preLoaderRoute: typeof ApplicationIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/un_manager/new': {
+      id: '/un_manager/new'
+      path: '/un_manager/new'
+      fullPath: '/un_manager/new'
+      preLoaderRoute: typeof Un_managerNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/un_manager/$un_managerid': {
+      id: '/un_manager/$un_managerid'
+      path: '/un_manager/$un_managerid'
+      fullPath: '/un_manager/$un_managerid'
+      preLoaderRoute: typeof Un_managerUn_manageridRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/task/new': {
+      id: '/task/new'
+      path: '/task/new'
+      fullPath: '/task/new'
+      preLoaderRoute: typeof TaskNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/task/$taskid': {
+      id: '/task/$taskid'
+      path: '/task/$taskid'
+      fullPath: '/task/$taskid'
+      preLoaderRoute: typeof TaskTaskidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/student/new': {
+      id: '/student/new'
+      path: '/student/new'
+      fullPath: '/student/new'
+      preLoaderRoute: typeof StudentNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/student/$studentid': {
+      id: '/student/$studentid'
+      path: '/student/$studentid'
+      fullPath: '/student/$studentid'
+      preLoaderRoute: typeof StudentStudentidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/specialition/new': {
+      id: '/specialition/new'
+      path: '/specialition/new'
+      fullPath: '/specialition/new'
+      preLoaderRoute: typeof SpecialitionNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/specialition/$specialitionid': {
+      id: '/specialition/$specialitionid'
+      path: '/specialition/$specialitionid'
+      fullPath: '/specialition/$specialitionid'
+      preLoaderRoute: typeof SpecialitionSpecialitionidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_rating/new': {
+      id: '/pp_rating/new'
+      path: '/pp_rating/new'
+      fullPath: '/pp_rating/new'
+      preLoaderRoute: typeof Pp_ratingNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_rating/$pp_ratingid': {
+      id: '/pp_rating/$pp_ratingid'
+      path: '/pp_rating/$pp_ratingid'
+      fullPath: '/pp_rating/$pp_ratingid'
+      preLoaderRoute: typeof Pp_ratingPp_ratingidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_manager/new': {
+      id: '/pp_manager/new'
+      path: '/pp_manager/new'
+      fullPath: '/pp_manager/new'
+      preLoaderRoute: typeof Pp_managerNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pp_manager/$pp_managerid': {
+      id: '/pp_manager/$pp_managerid'
+      path: '/pp_manager/$pp_managerid'
+      fullPath: '/pp_manager/$pp_managerid'
+      preLoaderRoute: typeof Pp_managerPp_manageridRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/place/new': {
+      id: '/place/new'
+      path: '/place/new'
+      fullPath: '/place/new'
+      preLoaderRoute: typeof PlaceNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/place/$placeid': {
+      id: '/place/$placeid'
+      path: '/place/$placeid'
+      fullPath: '/place/$placeid'
+      preLoaderRoute: typeof PlacePlaceidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facultation/new': {
+      id: '/facultation/new'
+      path: '/facultation/new'
+      fullPath: '/facultation/new'
+      preLoaderRoute: typeof FacultationNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facultation/$facultationid': {
+      id: '/facultation/$facultationid'
+      path: '/facultation/$facultationid'
+      fullPath: '/facultation/$facultationid'
+      preLoaderRoute: typeof FacultationFacultationidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/city/new': {
+      id: '/city/new'
+      path: '/city/new'
+      fullPath: '/city/new'
+      preLoaderRoute: typeof CityNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/city/$cityid': {
+      id: '/city/$cityid'
+      path: '/city/$cityid'
+      fullPath: '/city/$cityid'
+      preLoaderRoute: typeof CityCityidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/new': {
+      id: '/application/new'
+      path: '/application/new'
+      fullPath: '/application/new'
+      preLoaderRoute: typeof ApplicationNewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/application/$applicationid': {
+      id: '/application/$applicationid'
+      path: '/application/$applicationid'
+      fullPath: '/application/$applicationid'
+      preLoaderRoute: typeof ApplicationApplicationidRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApplicationApplicationidRoute: ApplicationApplicationidRoute,
+  ApplicationNewRoute: ApplicationNewRoute,
+  CityCityidRoute: CityCityidRoute,
+  CityNewRoute: CityNewRoute,
+  FacultationFacultationidRoute: FacultationFacultationidRoute,
+  FacultationNewRoute: FacultationNewRoute,
+  PlacePlaceidRoute: PlacePlaceidRoute,
+  PlaceNewRoute: PlaceNewRoute,
+  Pp_managerPp_manageridRoute: Pp_managerPp_manageridRoute,
+  Pp_managerNewRoute: Pp_managerNewRoute,
+  Pp_ratingPp_ratingidRoute: Pp_ratingPp_ratingidRoute,
+  Pp_ratingNewRoute: Pp_ratingNewRoute,
+  SpecialitionSpecialitionidRoute: SpecialitionSpecialitionidRoute,
+  SpecialitionNewRoute: SpecialitionNewRoute,
+  StudentStudentidRoute: StudentStudentidRoute,
+  StudentNewRoute: StudentNewRoute,
+  TaskTaskidRoute: TaskTaskidRoute,
+  TaskNewRoute: TaskNewRoute,
+  Un_managerUn_manageridRoute: Un_managerUn_manageridRoute,
+  Un_managerNewRoute: Un_managerNewRoute,
+  ApplicationIndexRoute: ApplicationIndexRoute,
+  CityIndexRoute: CityIndexRoute,
+  FacultationIndexRoute: FacultationIndexRoute,
+  PlaceIndexRoute: PlaceIndexRoute,
+  Pp_managerIndexRoute: Pp_managerIndexRoute,
+  Pp_ratingIndexRoute: Pp_ratingIndexRoute,
+  SpecialitionIndexRoute: SpecialitionIndexRoute,
+  StudentIndexRoute: StudentIndexRoute,
+  TaskIndexRoute: TaskIndexRoute,
+  Un_managerIndexRoute: Un_managerIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
