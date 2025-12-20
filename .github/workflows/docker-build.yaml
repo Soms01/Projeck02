@@ -28,7 +28,8 @@ jobs:
       - name: Install pnpm and build project
         run: |
           npm install -g pnpm
-          pnpm install
+          # ДОДАЄМО ПРАПОРЕЦЬ --no-frozen-lockfile
+          pnpm install --no-frozen-lockfile
           pnpm run build
 
       # Крок: Авторизація в GitHub Container Registry
