@@ -1,40 +1,52 @@
 name: Build and Push Docker Image
 
+# 2.1. Два тригери: ручний та по пушу в конкретні гілки
 on:
   workflow_dispatch: # Тригер за ручним викликом
   push:
     branches:
-      - 'main'      
-      - 'feature/*'  
+      - 'main'       # Тригер за пушем у main
+      - 'feature/*'  # Тригер за пушем у будь-яку гілку, що починається на feature/
 
+# Надаємо права для запису пакетів (важливо для кроку Login та Push)
 permissions:
   packages: write
   contents: read
 
 jobs:
+  # 2.2. Один job
   build-and-push:
     runs-on: ubuntu-latest
     
     steps:
+      # Крок: Клонування репозиторію
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Крок: Встановлення pnpm та збірка (ВСЕ В ОДНОМУ СКРИПТІ, як вимагає завдання)
+      # Примітка: Цей крок спрацює, тільки якщо у вас є package.json
       - name: Install pnpm and build project
         run: |
           npm install -g pnpm
-          pnpm install --no-frozen-lockfile
+          pnpm install
           pnpm run build
 
+      # Крок: Авторизація в GitHub Container Registry
       - name: Login to GitHub Container Registry
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
+          # Використовуємо context: github.actor - це ваш логін
           username: ${{ github.actor }}
+          # Вбудований токен
           password: ${{ secrets.GITHUB_TOKEN }}
 
+      # Крок: Збірка та завантаження (Build & Push)
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
         with:
           context: . # Поточна директорія
           push: true
+          # Формування тегу: ghcr.io / логін / репозиторій
+          # github.repository вже містить формат "owner/repo"
           tags: ghcr.io/${{ github.repository }}
