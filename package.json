@@ -47,6 +47,7 @@
     "@tanstack/react-router": "^1.139.14",
     "@tanstack/react-router-devtools": "^1.141.2",
     "@tanstack/react-table": "^8.21.3",
+    "@tanstack/router-devtools": "^1.141.8",
     "axios": "^1.13.2",
     "dayjs": "^1.11.19",
     "i18next": "^25.7.1",
