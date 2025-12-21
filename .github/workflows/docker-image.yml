@@ -37,4 +37,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/dusha2/practical-work-8:latest
+          tags: ghcr.io/Soms01/Projeck02:latest
