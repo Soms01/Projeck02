@@ -37,4 +37,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/Soms01/Projeck02:latest
+          tags: ghcr.io/soms01/projeck02:latest
