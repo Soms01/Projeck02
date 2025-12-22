@@ -39,7 +39,7 @@ jobs:
           context: .
           push: true
           # Використовуємо ваш тег
-          tags: ghcr.io/soms2/projeck02:latest
+          tags: ghcr.io/Soms01/projeck02:latest
 
   # --- JOB 2: ДЕПЛОЙ В AZURE (Нова частина) ---
   deploy:
