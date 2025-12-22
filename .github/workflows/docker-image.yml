@@ -56,4 +56,4 @@ jobs:
         uses: azure/webapps-deploy@v2
         with:
           app-name: Lab10-Resource
-          images: ghcr.io/soms2/projeck02:latest
+          images: ghcr.io/Soms01/projeck02:latest
