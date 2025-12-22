@@ -1,4 +1,4 @@
-name: Build and Deploy to Azure
+name: Front-end Build and Publish
 
 on:
   workflow_dispatch:
@@ -8,11 +8,11 @@ on:
       - 'feature/*'
 
 permissions:
-  packages: write
   contents: read
+  packages: write
 
 jobs:
-  # --- JOB 1: Збірка та публікація образу (Те, що ми вже зробили) ---
+  # --- JOB 1: ЗБІРКА (Те, що у вас вже працює) ---
   build-and-push:
     runs-on: ubuntu-latest
     
@@ -20,15 +20,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install pnpm and build project
+      - name: Install pnpm, dependencies and build
         run: |
           npm install -g pnpm
-          pnpm install --no-frozen-lockfile
-          # Ваше виправлення для TypeScript
-          pnpm add -D @tanstack/router-devtools
+          pnpm install
           pnpm run build
 
-      - name: Login to GitHub Container Registry
+      - name: Log in to the Container registry
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
@@ -40,26 +38,22 @@ jobs:
         with:
           context: .
           push: true
-          # Важливо: додаємо тег :latest, щоб Azure точно знав, що брати
-          tags: ghcr.io/${{ github.repository }}:latest
+          # Використовуємо ваш тег
+          tags: ghcr.io/soms2/projeck02:latest
 
-  # --- JOB 2: Деплой в Azure (Нова частина) ---
+  # --- JOB 2: ДЕПЛОЙ В AZURE (Нова частина) ---
   deploy:
     runs-on: ubuntu-latest
-    needs: build-and-push # Цей рядок означає: "не починай деплой, доки не закінчиться збірка"
+    needs: build-and-push  # Чекаємо, поки завершиться збірка
     
     steps:
-      # Крок 4a: Логін в Azure
       - name: Azure Login
         uses: azure/login@v2
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
-      # Крок 4b: Деплой контейнера
       - name: Deploy to Azure Web App
         uses: azure/webapps-deploy@v2
         with:
-          # 👇 ЗАМІНІТЬ ЦЕ НА НАЗВУ ВАШОГО APP SERVICE, ЯКИЙ ВИ СТВОРИЛИ В AZURE
-          app-name: 'Lab10-Resource' 
-          # Вказуємо той самий образ, який ми зібрали у попередньому job
-          images: ghcr.io/${{ github.repository }}:latest
+          app-name: Lab10-Resource
+          images: ghcr.io/soms2/projeck02:latest
