@@ -1,4 +1,4 @@
-name: Front-end Build and Publish
+name: Build and Deploy to Azure
 
 on:
   workflow_dispatch:
@@ -8,10 +8,11 @@ on:
       - 'feature/*'
 
 permissions:
-  contents: read
   packages: write
+  contents: read
 
 jobs:
+  # --- JOB 1: Збірка та публікація образу (Те, що ми вже зробили) ---
   build-and-push:
     runs-on: ubuntu-latest
     
@@ -19,13 +20,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install pnpm, dependencies and build
+      - name: Install pnpm and build project
         run: |
           npm install -g pnpm
-          pnpm install
+          pnpm install --no-frozen-lockfile
+          # Ваше виправлення для TypeScript
+          pnpm add -D @tanstack/router-devtools
           pnpm run build
 
-      - name: Log in to the Container registry
+      - name: Login to GitHub Container Registry
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
@@ -37,4 +40,26 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/soms01/projeck02:latest
+          # Важливо: додаємо тег :latest, щоб Azure точно знав, що брати
+          tags: ghcr.io/${{ github.repository }}:latest
+
+  # --- JOB 2: Деплой в Azure (Нова частина) ---
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build-and-push # Цей рядок означає: "не починай деплой, доки не закінчиться збірка"
+    
+    steps:
+      # Крок 4a: Логін в Azure
+      - name: Azure Login
+        uses: azure/login@v2
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+      # Крок 4b: Деплой контейнера
+      - name: Deploy to Azure Web App
+        uses: azure/webapps-deploy@v2
+        with:
+          # 👇 ЗАМІНІТЬ ЦЕ НА НАЗВУ ВАШОГО APP SERVICE, ЯКИЙ ВИ СТВОРИЛИ В AZURE
+          app-name: 'Lab10-Resource' 
+          # Вказуємо той самий образ, який ми зібрали у попередньому job
+          images: ghcr.io/${{ github.repository }}:latest
